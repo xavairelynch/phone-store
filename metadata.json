@@ -1,0 +1,8 @@
+{
+  "name": "RedLine Mobile",
+  "description": "Premium store for next-gen smartphones and accessories with a bold black and red aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+
+  --color-brand-red: #E10600;
+  --color-brand-black: #FFFFFF;
+  --color-brand-dark: #F5F5F5;
+  --color-brand-accent: #E5E5E5;
+  --color-text-primary: #0D0D0D;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-black text-text-primary selection:bg-brand-red selection:text-white font-sans;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-black/5;
+}
+
+.geometric-border {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(225, 6, 0, 0.6);
+}
+
+.red-glow {
+  box-shadow: 0 0 20px rgba(225, 6, 0, 0.4);
+}
+
+.red-glow-strong {
+  box-shadow: 0 0 40px rgba(225, 6, 0, 0.6);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(-5deg); }
+  50% { transform: translateY(-15px) rotate(-2deg); }
+  100% { transform: translateY(0px) rotate(-5deg); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
